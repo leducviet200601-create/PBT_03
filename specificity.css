@@ -1,0 +1,29 @@
+/* 1. element selector */
+p { color: gray; }                    /* (0,0,0,1) */
+
+/* 2. class */
+.text { color: blue; }                /* (0,0,1,0) */
+
+/* 3. class */
+.highlight { color: green; }          /* (0,0,1,0) */
+
+/* 4. attribute */
+p[class] { color: orange; }           /* (0,0,1,1) */
+
+/* 5. descendant */
+body p { color: purple; }             /* (0,0,0,2) */
+
+/* 6. multiple class */
+.text.highlight { color: pink; }      /* (0,0,2,0) */
+
+/* 7. class + element */
+p.text { color: brown; }              /* (0,0,1,1) */
+
+/* 8. id */
+#demo { color: red; }                 /* (0,1,0,0) */
+
+/* 9. id + class */
+#demo.text { color: teal; }           /* (0,1,1,0) */
+
+/* 10. id + class + element */
+p#demo.text { color: black; }        /* (0,1,1,1) */
